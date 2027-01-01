@@ -4,7 +4,7 @@
 - 5 egg yolks
 - 1 teaspoon aniseed
 - 2 teaspoons baking powder
-- 2 tablspoons milk
+- 2 tablespoons milk
 - 2 cups all purpose flour
 - 1 teaspoon crisco shortening
 - 2 cups white sugar
