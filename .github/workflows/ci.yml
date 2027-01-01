@@ -17,4 +17,4 @@ jobs:
       - name: Check GitHub Actions
         uses: kjanat/actionlint@v1.17.1
       - name: Check for typos
-        uses: crate-ci/typos@v1.41.0
+        uses: crate-ci/typos@v1.53.0
